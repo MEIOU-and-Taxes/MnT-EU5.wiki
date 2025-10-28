@@ -1,7 +1,7 @@
 # Documentation
 ## Development roadmap graph
 ### View & edit
-The graph is a .graphml file, designed to be edited with the yEd Graph Editor desktop app or yEd Live web app.
+The graph is a .graphml file, designed to be edited with the [yEd Graph Editor desktop app](https://www.yworks.com/products/yed/download) or [yEd Live web app](https://www.yworks.com/yed-live/).
 ### Compare
 #### Steps to enable command 'git diff-roadmap':
 1. Get https://github.com/Dev2150/graphml-yed-diff-tool
