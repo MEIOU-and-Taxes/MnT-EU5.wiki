@@ -6,7 +6,7 @@ The graph is a .graphml file, designed to be edited with the [yEd Graph Editor d
 #### Steps to enable command 'git diff-roadmap':
 1. Get https://github.com/Dev2150/graphml-yed-diff-tool
 2. ABSOLUTE_PATH = the absolute path to 'graphml-yed-diff-tool\graphml-diff.bat'
-3. Make sure the separator is '/', not '\'
+3. Make sure the separator is '/', not '\\'
 4. Add to the file MnT-EU5/.git/config & replace ABSOLUTE_PATH:
 - `[alias]
     diff-roadmap = "!ABSOLUTE_PATH/graphml-yed-diff-tool/graphml-diff.bat \"$@\" -- \"MEIOUandTaxes/Documentation/Development roadmap.graphml\""`
