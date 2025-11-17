@@ -27,7 +27,7 @@ This repository uses a streamlined Git Flow model for mod development
 
 ---
 
-# Git Flow Diagram (GitHub Wiki Compatible)
+# Git Flow Diagram
 ```mermaid
 gitGraph
     %% Declare the development branch
@@ -64,7 +64,7 @@ gitGraph
     checkout release
     merge development id: "Release V1.0"
     commit id: "Tag V1.0" tag: "V1.0"
-
+```
 ---
 # Git settings for following the workflow
 
