@@ -1,8 +1,4 @@
-# Git Flow Process
-
-This repository uses a streamlined Git Flow model for mod development
-
-## Branch Overview
+This repository uses a streamlined Git Flow model for mod development.
 
 ### **development (default branch)**
 - The main development line.
@@ -25,7 +21,7 @@ This repository uses a streamlined Git Flow model for mod development
 - Used for release testing, documentation, and deployment steps.  
 - Tagged upon release (e.g., `V1.0`).
 
-# Git Flow Diagram
+## Git Flow Diagram
 ```mermaid
 gitGraph
     %% Declare the development branch
@@ -64,12 +60,12 @@ gitGraph
     commit id: "Tag V1.0" tag: "V1.0"
 ```
 
-# Git settings for following the workflow
+## Git settings for following the workflow
 
 * use rebase pull when pulling from remote (--rebase)
 * use merge "No Fast Forward merge" (--no-ff)
 
-# Further Notes:
+## Further Notes:
 Be wary and careful about the following things:
 * Regularily update your feature branches to dev, the longer you wait the more merge conflict resolve work in the end!
 * Never use merge rebase to update your feature branches!
