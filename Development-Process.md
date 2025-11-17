@@ -42,15 +42,19 @@ gitGraph
     checkout development
     merge feature/my-feature id: "Feature Squashed"
 
-    %% Hotfix Branch
-    branch hotfix/urgent-bug
-    commit id: "Hotfix Work"
-    checkout development
-    merge hotfix/urgent-bug id: "Hotfix Squashed"
-
     %% Release Branch (branched from development)
     branch release
     commit id: "Release Snapshot"
+
+    %% Hotfix Branch
+    branch hotfix/urgent-bug
+    commit id: "Hotfix Work"
+
+    checkout development
+    merge hotfix/urgent-bug id: "Hotfix Squashed"
+    checkout release
+    merge hotfix/urgent-bug id: "Hotfix Squashed Release"
+
 
     %% Additional development work
     checkout development
@@ -61,3 +65,16 @@ gitGraph
     merge development id: "Release V1.0"
     commit id: "Tag V1.0" tag: "V1.0"
 
+---
+# Git settings for following the workflow
+
+* use rebase pull when pulling from remote (--rebase)
+* use merge "No Fast Forward merge" (--no-ff)
+
+---
+# Further Notes:
+Be wary and careful about the following things:
+* Regularily update your feature branches to dev, the longer you wait the more merge conflict resolve work in the end!
+* Never use merge rebase to update your feature branches!
+* Before opening a PR ALWAYS make your feature branch up to date to dev by merging dev into your branch!
+* Be VERY thoughtful and carefui with file movement and renaming between branches. It can easily cause many merge conflicts and history issues! Rename files only if really necessary!
