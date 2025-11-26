@@ -2,7 +2,7 @@
 * [Development Process](https://github.com/MEIOU-and-Taxes/MnT-EU5/wiki/Development-Process)
 
 # Documentation
-## 
+## Plotter
 To enable plotting, run in console: 
 `event LOGGER_CHARTS.04`
 
