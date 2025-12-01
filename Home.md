@@ -19,10 +19,14 @@ Hovered line is thickened for emphasis
 
 Hotkeys:
 - When chart table is closed (e.g. when the app is started), the number hotkeys (e.g. 1, 2, 3) can be pressed any time to switch between charts.
-  - Press 1 to jump to **building types by region** plot. 
-    - You can see the built buildings in a certain year in all regions, certain building built over time in all regions or buldings built over time in a region
-  - Press 2 to jump to **goods prices by region** plot
-    - You can see the prices of different goods in a certain year, the price of a good over time in all regions or the evolution of prices of different goods in a region
+  - Press 1 to jump to **building types by region** plot. You can see 
+    - built buildings in a certain year in all regions, 
+    - certain building built over time in all regions or 
+    - buldings built over time in a region
+  - Press 2 to jump to **goods prices by region** plot. You can see 
+    - the prices of different goods in a certain year, 
+    - the price of a good over time in all regions or 
+    - the evolution of prices of different goods in a region
   - Press 3 to jump to **market statistics** plot, where you can track a certain property of markets over time:
     - Burgher imports & exports
     - Food
@@ -32,10 +36,11 @@ Hotkeys:
     - Monthly food (balance)
     - Merchant capacity
     - Total value added
-  - Press 4 to jump to **population by region** plot
-    - Can track population over time in all regions or in a specific region
-  - Press 5 to jump to **road type by region** plot
-    - Can track regional coverage over time for every type of road or coverage for every type of road in a specific region
+  - Press 4 to jump to **population by region** plot. Can check:
+    - population over time in all regions or in a specific region
+  - Press 5 to jump to **road type by region** plot. Can track: 
+    - regional coverage over time for every type of road or 
+    - coverage for every type of road in a specific region
 
 
 - Press ` (backquote) to open table of the 3 charts with their corresponding hotkey
