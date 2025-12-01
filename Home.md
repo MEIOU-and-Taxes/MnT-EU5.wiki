@@ -6,7 +6,7 @@
 To allow plotting to have data, logging has to be enabled, by opening the console in the game and running: 
 `event LOGGER_CHARTS.01`. You _will_ get feedback in the error.log file that the logging is activated.
 
-When satisfied with the data, run MT_grapher.py & follow the short instructions (assigning in file config.ini the path to the log folder)
+When satisfied with the data, run `MT_grapher.py` & follow the short instructions (assigning in file `config.ini` the path to the log folder)
 
 The plot can have a time filter, a region filter or others.
 
