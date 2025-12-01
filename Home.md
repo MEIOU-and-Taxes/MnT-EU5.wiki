@@ -4,7 +4,7 @@
 # Documentation
 ## Plotter
 To allow plotting to have data, logging has to be enabled, by opening the console in the game and running: 
-`event LOGGER_CHARTS.04`
+`event LOGGER_CHARTS.01`
 
 When satisfied with the data, run MT_grapher.py & follow the short instructions (assigning in file config.ini the path to the log folder)
 
