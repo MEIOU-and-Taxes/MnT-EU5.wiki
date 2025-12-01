@@ -39,7 +39,7 @@ Hotkeys:
   - Press 4 to jump to **population by region** plot. Can check:
     - population over time in all regions or in a specific region
   - Press 5 to jump to **road type by region** plot. Can track: 
-    - regional coverage over time for every type of road or 
+    - regional coverage over time for a certain type of road or 
     - coverage for every type of road in a specific region
 
 
