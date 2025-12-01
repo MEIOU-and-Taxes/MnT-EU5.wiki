@@ -34,6 +34,8 @@ Hotkeys:
     - Total value added
   - Press 4 to jump to **population by region** plot
     - Can track population over time in all regions or in a specific region
+  - Press 5 to jump to **road type by region** plot
+    - Can track regional coverage over time for every type of road or coverage for every type of road in a specific region
 
 
 - Press ` (backquote) to open table of the 3 charts with their corresponding hotkey
