@@ -17,6 +17,8 @@ There are 2 types of charts, based on the selected filters:
 Tooltip is displayed, showing the 20 closest lines to the cursor (it wouldn't fit in the tooltip otherwise)
 Hovered line is thickened for emphasis
 
+It comes with predefined filter buttons, for quickly switching between sets of filters for the current plot. They can be personalized in the `key_configs.json` file.
+
 Hotkeys:
 - When chart table is closed (e.g. when the app is started), the number hotkeys (e.g. 1, 2, 3) can be pressed any time to switch between charts.
   - Press 1 to jump to **building types by region** plot. You can see 
@@ -47,8 +49,11 @@ Hotkeys:
 - Can press tab to quickly jump between UI elements
 - When combobox is selected, can press up/down to quickly navigate between filters (e.g. time, regions, goods, building types, markets)
 - Can press right-click on combobox to reset filter
-- Press F11 for full-screen
-- Press F5 to reload the data (to keep the app open & have the data updated as you play the game)
+- Press 'F' for full-screen
+- Press 'Shift+S' to reload the data (to keep the app open & have the data updated as you play the game)
+- Press 'Ctrl+S' to export the data (to prevent it from getting overwritten, if it is in the default logs folder)
+
+- Filter-switch buttons have associated function key hotkeys (e.g. F1, F2) for quickly setting certain filters.
 
 ## Development roadmap graph
 ### View & edit
