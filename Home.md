@@ -3,6 +3,8 @@
 
 # Documentation
 ## Plotter
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/af1da70f-eda1-4d29-a62f-17b59a4f51b2" />
+
 To allow plotting to have data, logging has to be enabled, by opening the console in the game and running: 
 `event LOGGER_CHARTS.01`. You _will_ get feedback in the `error.log` file that the logging is activated.
 
