@@ -47,15 +47,15 @@ Hotkeys:
     - coverage for every type of road in a specific region
 
 
-- Press ` (backquote) to open table of the 3 charts with their corresponding hotkey
-- Can press tab to quickly jump between UI elements
-- When combobox is selected, can press up/down to quickly navigate between filters (e.g. time, regions, goods, building types, markets)
+- Press `` ` `` (backquote) to open table of the 3 charts with their corresponding hotkey
+- Press `Tab` to quickly jump between UI elements
+- When combobox is selected, can press `up`/ `down` to quickly navigate between filters (e.g. time, regions, goods, building types, markets)
 - Can press right-click on combobox to reset filter
-- Press 'F' for full-screen
-- Press 'Shift+S' to reload the data (to keep the app open & have the data updated as you play the game)
-- Press 'Ctrl+S' to export the data (to prevent it from getting overwritten, if it is in the default logs folder)
+- Press `F` for full-screen
+- Press `Shift+S` to reload the data (to keep the app open & have the data updated as you play the game)
+- Press `Ctrl+S` to export the data (to prevent it from getting overwritten, if it is in the default logs folder)
 
-- Filter-switch buttons have associated function key hotkeys (e.g. F1, F2) for quickly setting certain filters.
+- Filter-switch buttons have associated function key hotkeys (e.g. `F1`, `F2`) for quickly setting certain filters.
 
 ## Development roadmap graph
 ### View & edit
