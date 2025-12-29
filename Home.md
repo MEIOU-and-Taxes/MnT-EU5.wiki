@@ -1,4 +1,6 @@
 # Quicklinks
+* [Mod Vision](https://github.com/MEIOU-and-Taxes/MnT-EU5/wiki/MEIOU-and-Taxes-for-EU5-%E2%80%90-Mod-Vision)
+* [Onboarding Guide](https://github.com/MEIOU-and-Taxes/MnT-EU5/wiki/Onboarding-%E2%80%90-M&T-for-EU5-Development)
 * [Development Process](https://github.com/MEIOU-and-Taxes/MnT-EU5/wiki/Development-Process)
 
 # Documentation
