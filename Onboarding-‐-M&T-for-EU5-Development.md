@@ -25,7 +25,7 @@ Everything that is going on in Github is streamed into the dicord channel [githu
 To work with the mod you need to follow the below steps to setup GIT properly.
 
 0. (for Contributors) - Fork the "Mnt-EU5" Github repository via the [Code Overview](https://github.com/MEIOU-and-Taxes/MnT-EU5) to create your own working repository. 
-<img width="1322" height="68" alt="image" src="https://github.com/user-attachments/assets/17cf8fd7-43c6-4047-94f1-8a4eb27f2262" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/17cf8fd7-43c6-4047-94f1-8a4eb27f2262" />
 
 1. Install Git on your local PC in order to work with it. You can download it from [here](https://git-scm.com/install/). We recommend the following install options:
 * Install Components = Git Bash, Shell Integratoin, Git LFS
