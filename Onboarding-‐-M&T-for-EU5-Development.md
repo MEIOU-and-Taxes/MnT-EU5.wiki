@@ -50,4 +50,6 @@ First if you didnt already you should read the mods vision statement (link above
 
 Before working on the mod read up on what is happening in discord, engage in discussion, check the goal list in the design space (Link above) and the Changelog file. 
 
+For playing the mod you should either use develop (unstable) or one of the release branches in release/.
+
 Last but not least: Dont be scared to make proposals! We are discusison enjoyers, lets talk about stuff in discord and if you need any help contact team members. If you feel like you would benefit from being "assigned" certain tasks insted of making up your own ideas, contact Beorsferth or some other Senior so we can make stuff happen.
