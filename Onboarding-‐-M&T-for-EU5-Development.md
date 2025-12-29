@@ -24,7 +24,9 @@ Everything that is going on in Github is streamed into the dicord channel [githu
 
 To work with the mod you need to follow the below steps to setup GIT properly.
 
-0. (for Contributors) - Fork the "Mnt-EU5" Github repository via the [Code Overview](https://github.com/MEIOU-and-Taxes/MnT-EU5) to create your own working repository. <img width="1322" height="68" alt="image" src="https://github.com/user-attachments/assets/17cf8fd7-43c6-4047-94f1-8a4eb27f2262" />
+0. (for Contributors) - Fork the "Mnt-EU5" Github repository via the [Code Overview](https://github.com/MEIOU-and-Taxes/MnT-EU5) to create your own working repository. 
+<img width="1322" height="68" alt="image" src="https://github.com/user-attachments/assets/17cf8fd7-43c6-4047-94f1-8a4eb27f2262" />
+
 1. Install Git on your local PC in order to work with it. You can download it from [here](https://git-scm.com/install/). We recommend the following install options:
 * Install Components = Git Bash, Shell Integratoin, Git LFS
 * Editor = "VS Code",
@@ -32,9 +34,12 @@ To work with the mod you need to follow the below steps to setup GIT properly.
 * HTTPS transport backend = OpenSSL, 
 * Line ending handling="Checkout as-is, commit as-is",
 * Credential helper = Git Credential Manager
+
 2. (Voluntary) Install a Git GUI Programm to make work easier. One recommendation is using [Fork](https://git-fork.com/).
 3. Create a /mod folder in your EUV Documents folder like so C:\Users\**YOUR_USER_NAME**\Documents\Paradox Interactive\Europa Universalis V\mod
-4. Use Git Command Line or GUI to clone the repository into the mod folder via HTTPS. Either the main repo URL or the URL of your fork if you are contributor. <img width="613" height="261" alt="image" src="https://github.com/user-attachments/assets/a6469a9d-c2d0-481d-9dd3-a766e9ed5e19" />
+4. Use Git Command Line or GUI to clone the repository into the mod folder via HTTPS. Either the main repo URL or the URL of your fork if you are contributor. 
+<img width="613" height="261" alt="image" src="https://github.com/user-attachments/assets/a6469a9d-c2d0-481d-9dd3-a766e9ed5e19" />
+
 5. Create a Playset inside the EUV applications containing the mod.
 6. Install a IDE to work with the code files. We recommend [Visual Studio Code](https://code.visualstudio.com/).
 7. (optional) Get some extension for PDX Code Highlighting and support like: [Paradox Highlight](https://marketplace.visualstudio.com/items?itemName=dragon-archer.paradox-highlight).
