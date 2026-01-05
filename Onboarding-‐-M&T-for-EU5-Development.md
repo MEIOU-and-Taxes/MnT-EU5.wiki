@@ -42,6 +42,8 @@ To work with the mod you need to follow the below steps to setup GIT properly.
 
 5. Create a Playset inside the EUV applications containing the mod.
 6. Install a IDE to work with the code files. We recommend [Visual Studio Code](https://code.visualstudio.com/).
+6.1. If you use VSCode: Set Settings for file encoding to use UTF-8 with BOM as standard (Open VS Code, Hit Control + ',' and search for 'encoding')
+6.2. If you use VSCode: Set settings for End of File (EOF) to use LF (Open VS Code, Hit Control + ',' and search for 'eol')
 7. (optional) Get some extension for PDX Code Highlighting and support like: [Paradox Highlight](https://marketplace.visualstudio.com/items?itemName=dragon-archer.paradox-highlight).
 8. (optional) When working on the mod we recommend using the startup option "--debug_mode" in the steam application. This makes it so that the game shows debug information, console commands and that the game dynamically loads changes to most files.
 
