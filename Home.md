@@ -4,6 +4,80 @@
 * [Development Process](https://github.com/MEIOU-and-Taxes/MnT-EU5/wiki/Development-Process)
 
 # Documentation
+
+## RGO substitution rundown
+
+### TLDR;
+We replaced RGOs with buildings, its not really balanced yet, but the basics are there and it seems to be working.
+
+We are stopping major changes on this branch to inform the rest of the team and ask for input/feedback. Also this branch has grown very big and the amount of changes is huge. We have arrived at a point where it seems to all work, its not perfect, but the basics are there and we'd like to request your feedback. 
+
+### Why do we want to replace RGOs in the first place?
+- There can only be 1 single RGO per location
+- RGO cannot have input, which does not respect having a closed-loop economy
+- RGO cannot have multiple PMs
+### Changelog:
+- RGOs are fully replaced by buildings
+- Basegame RGO sizes hard-locked to zero by removing all base RGO size
+- Added new RGO replacement buildings, localized them, gave them the pictures of the previous RGOs
+- Buildings that have similar functionality as RGOs are now merged 
+	- e.g. lumbermill (lumber), sand pits (sand), claypits (clay) & fruit orchards (fruit)
+- Full replace of Vanilla building_types folder (using filenames overwrite, `replace_path` is broken atm)
+- Balance changes done with calculation in excel spreadsheet
+
+#### Spreadsheet
+##### PM
+- RGO-buildings now produce their full output in their 2nd PM, which now requires some input
+- The 1st PM produces a weakened output, and they still require very little input
+	- They were initially designed not to require anything, so that they can bootstrap the economy, but:
+		- There are errors complaining about profitability and they suggest there is an overflow
+			- This overflow results in the PM not working at all (its output does not reach the market)
+		- The economy still boostraps even if all PMs have input
+- Some RGO-buildings have a 3rd PM, unlocked by an advance
+- Some PM inputs can be replaced, e.g. 
+	- livestock with horses, for transportation
+	- wheat with millet (sturdy grains), for animal feed
+##### Config tab
+![Config tab](https://i.imgur.com/97QQGm9.png)
+- Buildings are assigned categories
+- So that the output for multiple buildings can be changed simultaneously by editing cells in the column `Output w/o tools`
+- Same logic for `tool consumption`, for the the 2nd PM
+##### Goods tab (main)
+ ![Goods tab](https://i.imgur.com/ocRqDmE.png)
+
+| Category | Column     | Type    | Description                                                                  |
+| -------- | ---------- | ------- | ---------------------------------------------------------------------------- |
+|          | Good       | Input   | Good name                                                                    |
+|          | Type       | Input   | Good type                                                                    |
+|          | Price      | Input   | Default good price                                                           |
+|          | Category   | Input   | Type of building, list is in config tab                                      |
+| Basic PM | Output     | Formula | First/basic PM output, assigned based on `Category`                          |
+| Basic PM | Qty        | Input   | Input quantity of `Basic PM > Good` the first PM takes                       |
+| Basic PM | Good       | Input   | Which good the first PM consumes                                             |
+| Basic PM | Cost       | Formula | How much the input goods cost                                                |
+| Basic PM | Profit     | Formula | Profit of first/basic PM, assuming default good price                        |
+| 2nd PM   | $ GOOD $   | Input   | Input quantity for every good for the 2nd PM                                 |
+| 2nd PM   | Output     | Input   | Output quantity for 2nd PM                                                   |
+| 2nd PM   | Profit     | Formula | Output value - Input cost, assuming default good price                       |
+| 2nd PM   | Difference | Formula | Difference in profits between first & second PM, assuming default good price |
+- 3rd PM's group of columns are analogous with the 2nd PM's
+
+### Caveats: 
+- Because our RGO buildings are buildings, their output is reduced by market access. 
+  - To balance this out we increased outputs
+    - Setting market access per building is impossible, the only way to circumvent this issue would be set market access to 100% everywhere which creates a plethora of problems
+- Every production method of any building needs an input. 
+  - If we give output without input in a PM, like Vanilla RGOs have, the profit calc for the PM can overflow, which bricks the entire production method. 
+    - That is why we added small inputs everywhere. 
+- UI will need a lot of adjustments, but not before we have deemed the current state of the RGO-substitution branch ready to merge. 
+
+### TODO:
+- [# Attach PMs involving guns to an advance](https://github.com/MEIOU-and-Taxes/MnT-EU5/issues/152)
+- Replace modifiers
+  - Max RGO limit
+  - Max RGO limit for rural
+  - Max RGO limit for urban
+
 ## Plotter
 <img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/af1da70f-eda1-4d29-a62f-17b59a4f51b2" />
 
@@ -28,7 +102,7 @@ Hotkeys:
   - Press 1 to jump to **building types by region** plot. You can see 
     - built buildings in a certain year in all regions, 
     - certain building built over time in all regions or 
-    - buldings built over time in a region
+    - buildings built over time in a region
   - Press 2 to jump to **goods prices by region** plot. You can see 
     - the prices of different goods in a certain year, 
     - the price of a good over time in all regions or 
