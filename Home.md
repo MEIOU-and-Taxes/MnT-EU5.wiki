@@ -19,8 +19,9 @@ We are stopping major changes on this branch to inform the rest of the team and 
 ### Changelog:
 - RGOs are fully replaced by buildings
   - `in_game\events\MnT_rgo_removal.txt`: The event that triggers RGO replacement
-  - `in_game\common\script_values\MnT_RGO_removal.txt`: Defines the initial & maximum levels and also the logic for preparation & replacement of RGOs
+  - `in_game\common\scripted_effects\MnT_rgo_removal.txt`: Defines the logic for preparation & replacement of RGOs
   - `in_game\common\building_types\RGO_buildings.txt`: Defines the RGO buildings
+  - `in_game\common\script_values\MnT_RGO_removal.txt`: Defines the initial & maximum levels
   - `in_game\common\scripted_triggers\MnT_RGO_substitution.txt`: Defines the locations the RGO-buildings can be spawned in
   - `in_game\common\goods_demand\MnT_building_construction_costs.txt`: Defines the good demands for construction
 
