@@ -89,6 +89,10 @@ We are stopping major changes on this branch to inform the rest of the team and 
 ## Code generators
 
 ### pm_profitability_excel
+
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/ebc54694-be6f-4fa2-8581-f6966d9be75d" />
+
+
 This code fetches all goods, all PMs & advances from the game, so that it creates a table of all PMs, with its consumed & produced goods
 
 - if it hasn't been run before, it will generate a config file, `tools\shared\config.ini`, where the game path has to be provided
