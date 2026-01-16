@@ -78,14 +78,6 @@ We are stopping major changes on this branch to inform the rest of the team and 
     - That is why we added small inputs everywhere. 
 - UI will need a lot of adjustments, but not before we have deemed the current state of the RGO-substitution branch ready to merge. 
 
-### TODO:
-- [# Attach PMs involving guns to an advance](https://github.com/MEIOU-and-Taxes/MnT-EU5/issues/152)
-- Replace modifiers
-  - Max RGO limit
-  - Max RGO limit for rural
-  - Max RGO limit for urban
-
-
 ## Code generators
 
 ### pm_profitability_excel
