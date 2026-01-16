@@ -90,7 +90,7 @@ We are stopping major changes on this branch to inform the rest of the team and 
 
 ### pm_profitability_excel
 
-<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/ebc54694-be6f-4fa2-8581-f6966d9be75d" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/ebc54694-be6f-4fa2-8581-f6966d9be75d" />
 
 
 This code fetches all goods, all PMs & advances from the game, so that it creates a table of all PMs, with its consumed & produced goods
@@ -159,22 +159,25 @@ Hotkeys:
 - Press `F` for full-screen
 - Press `Shift+S` to reload the data (to keep the app open & have the data updated as you play the game)
 - Press `Ctrl+S` to export the data (to prevent it from getting overwritten, if it is in the default logs folder)
+- Press `A` to open data analysis toolkit
 
 - Filter-switch buttons have associated function key hotkeys (e.g. `F1`, `F2`) for quickly setting certain filters.
 
 ### Data analysis toolkit
-This has to be run from a generated .csv, as opposed to parsing the logs every time the new window is created, so it is faster this way
+- This is opened from the plotter, by pressing the `Data analysis toolkit` button or pressing the 'A' hotkey
+- This has to be run from a generated .csv, as opposed to parsing the logs every time the new window is created, so it is faster this way
 
 #### Export analysis statistics
-- Generates a CSV, listing every logged numeric country variable its average, min, max, 25th percentile, 75th percentile and standard deviation
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/6074264e-afff-4675-805d-a663ae08c4c8" />
+- Generates a CSV file, listing every logged numeric country variable its minimum, 25th percentile, mean, 75th percentile, maximum and standard deviation
 - If the statistics are grouped by a categorical variable (e.g. continent, country_type, government_type), then it will generate an Excel file with a sheet for every state of categorical variable
-<img width="891" height="733" alt="image" src="https://github.com/user-attachments/assets/6074264e-afff-4675-805d-a663ae08c4c8" />
 
 #### Correlation matrix
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/50d3a4c8-2a16-49c1-ada4-57e6f32bfd1b" />
 
 #### Top correlation pairs
-<img width="705" height="258" alt="image" src="https://github.com/user-attachments/assets/26799ea7-99a6-40cb-b7be-287564020f3a" />
-Finds the strongest relationships between country variables from the logs
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/26799ea7-99a6-40cb-b7be-287564020f3a" />
+- Finds the strongest relationships between country variables from the logs
 The number of top pairs to find can be configured
 
 
