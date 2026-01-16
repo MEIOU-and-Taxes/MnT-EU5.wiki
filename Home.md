@@ -88,10 +88,16 @@ We are stopping major changes on this branch to inform the rest of the team and 
 
 ## Code generators
 
+### pm_profitability_excel
+This code fetches all goods, all PMs & advances from the game, so that it creates a table of all PMs, with its consumed & produced goods
+
+- if it hasn't been run before, it will generate a config file, `tools\shared\config.ini`, where the game path has to be provided
+
 ### rgo_building
 
 This code fetches all *non-produced* goods from the game to generate a text file based on a template text file, where `$GOOD$` is replaced with each good
 
+- if it hasn't been run before, it will generate a config file, `tools\shared\config.ini`, where the game path has to be provided
 - prepare template in `tools\generators_from_game_data\generators\rgo_building\input_templates`
 - make sure the new text file is encoded as `UTF-8`, without `BOM`
 - run `tools/generators_from_game_data/generators/rgo_building/rgo_building.py` with working directory `tools/generators_from_game_data/`
