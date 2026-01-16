@@ -161,14 +161,22 @@ Hotkeys:
 
 #### Export analysis statistics
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/6074264e-afff-4675-805d-a663ae08c4c8" />
+
 - Generates a CSV file, listing every logged numeric country variable its minimum, 25th percentile, mean, 75th percentile, maximum and standard deviation
 - If the statistics are grouped by a categorical variable (e.g. continent, country_type, government_type), then it will generate an Excel file with a sheet for every state of categorical variable
 
 #### Correlation matrix
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/50d3a4c8-2a16-49c1-ada4-57e6f32bfd1b" />
 
+- Gets the correlation relationship between every pair of numeric logged country variable, where positive values mean the two variables tend to grow/decrease together and negative means they tend to have an opposite effect on each other. The absolute variable determines the correlation strength:
+  - > ±0.7 -> strong/high
+  - between ±0.5 and ±0.7 -> moderate
+  - between ±0.3 and ±0.5 -> weak/low
+  - close to 0 -> no correlation
+
 #### Top correlation pairs
 <img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/26799ea7-99a6-40cb-b7be-287564020f3a" />
+
 - Finds the strongest relationships between country variables from the logs
 The number of top pairs to find can be configured
 
