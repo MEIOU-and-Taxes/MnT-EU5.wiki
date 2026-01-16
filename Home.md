@@ -85,6 +85,18 @@ We are stopping major changes on this branch to inform the rest of the team and 
   - Max RGO limit for rural
   - Max RGO limit for urban
 
+
+## Code generators
+
+### rgo_building
+
+This code fetches all *non-produced* goods from the game to generate a text file based on a template text file, where `$GOOD$` is replaced with each good
+
+- prepare template in `tools\generators_from_game_data\generators\rgo_building\input_templates`
+- make sure the new text file is encoded as `UTF-8`, without `BOM`
+- run `tools/generators_from_game_data/generators/rgo_building/rgo_building.py` with working directory `tools/generators_from_game_data/`
+- fetch the generated text file, which shares the name of the template file, from `tools\generators_from_game_data\generators\rgo_building\output`
+
 ## Plotter
 <img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/af1da70f-eda1-4d29-a62f-17b59a4f51b2" />
 
