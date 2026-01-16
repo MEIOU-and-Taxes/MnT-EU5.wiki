@@ -161,3 +161,20 @@ Hotkeys:
 - Press `Ctrl+S` to export the data (to prevent it from getting overwritten, if it is in the default logs folder)
 
 - Filter-switch buttons have associated function key hotkeys (e.g. `F1`, `F2`) for quickly setting certain filters.
+
+### Data analysis toolkit
+This has to be run from a generated .csv, as opposed to parsing the logs every time the new window is created, so it is faster this way
+
+#### Export analysis statistics
+- Generates a CSV, listing every logged numeric country variable its average, min, max, 25th percentile, 75th percentile and standard deviation
+- If the statistics are grouped by a categorical variable (e.g. continent, country_type, government_type), then it will generate an Excel file with a sheet for every state of categorical variable
+<img width="891" height="733" alt="image" src="https://github.com/user-attachments/assets/6074264e-afff-4675-805d-a663ae08c4c8" />
+
+#### Correlation matrix
+
+#### Top correlation pairs
+<img width="705" height="258" alt="image" src="https://github.com/user-attachments/assets/26799ea7-99a6-40cb-b7be-287564020f3a" />
+Finds the strongest relationships between country variables from the logs
+The number of top pairs to find can be configured
+
+
