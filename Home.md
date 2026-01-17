@@ -180,4 +180,39 @@ Hotkeys:
 - Finds the strongest relationships between country variables from the logs
 The number of top pairs to find can be configured
 
+## Script Profiler
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/b3920b03-e858-4346-911b-d62d26306f48" />
+
+Script Profiler is an in-game debugging tool to analyze the performance characteristics of scripts. It can be opened using console command `Script.Profiling.Gui` in debug-mode. 
+
+The most useful information that profiler provides includes the total execution time, execution time on the slowest thread, and times of invocations for scripts elements such as on_actions, event triggers and effects, script_value calculation. By clicking on it, you can go into the call stack of items listed in the `Callers` and `Callees` sections. 
+
+It's noteworthy that the profiler can analyze much, but not the entirety of the scripts. Specifically, things like auto-modifiers and many scripted guis might not show up in the profiler. Those have to be analyzed by doing manual timings.
+
+### General advice
+- The most useful mode is the default `Total time (inclusive)`, which shows the total execution time across all threads including the scripts that are called by the current thread. This means, for example, that an on_actions block that contains multiple events will combine the time spent on every event into their total execution time. This can be used to quickly see the most performance intensive sections of the code easily. Then, you can use `Total time (exclusive)` to see the impact of particular script lines.
+- I find that it's often useful to calculate the ratio between script's execution time to the total captured time rather than looking at the raw values.
+- Doing a controlled profiling run in observe mode, zoomed into a sea tile with no ui element in sight, matching the game's state with the profiler's on/off button, and disabling auto-save usually gives you pretty consistent results.
+- We can analyze whether a script is being parallelized by looking at its `Total time` and `Bottleneck time`. If they are the same, that means the script is run single-threadedly.
+
+### Some observations
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/89f5fca8-9172-49b1-a56a-6263ba1e765c" />
+
+- Iterators (such as `every_location_in_the_world`) are generally executed in a single thread.
+
+<img width="900" height="350" alt="image" src="https://github.com/user-attachments/assets/954e0db6-3050-44a1-b5d0-715ee0537567" />
+
+- The code inside `effect` blocks (including inside `on_action`) is generally run in a serial manner.
+
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/551f11a3-ff2d-4cd4-b7af-93878c8b0136" />
+
+- Events in `on_action` blocks are generally triggered and executed in a parallel manner. It might be preferable to change a huge iterator over the world into monthly country pulses, provided that there's no strict requirement for code execution order, and that the effects are performance intensive enough to justify the overhead of event calling.
+
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/cbc14204-f5ae-4f07-abf6-fecd297fd89e" />
+
+- Conditions in triggers and `if` blocks are evaluated from top to bottom, and the evaluation has short-circuiting, meaning that a false condition will skip all subsequent condition checks. This can occasionally be useful if the condition checks are expensive, where putting conditions that might more frequently fail will reduce the number of such expensive checks.
+
+<img width="900" height="300" alt="image" src="https://github.com/user-attachments/assets/03f2ec41-7612-4257-81e8-da63688c1f8d" />
+
+- `script_value` seems to be recalculated whenever it's accessed. This explains why alliance related scripts are some of the most performance intensive parts of vanilla scripts. If a complex script value is going to be used later in a script block, it's usually better to cache them in variables.
 
