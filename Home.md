@@ -210,7 +210,7 @@ It's noteworthy that the profiler can analyze much, but not the entirety of the 
 
 <img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/cbc14204-f5ae-4f07-abf6-fecd297fd89e" />
 
-- Conditions in triggers and `if` blocks are evaluated from top to bottom, and the evaluation has short-circuiting, meaning that a false condition will skip all subsequent condition checks. This can occasionally be useful if the condition checks are expensive, where putting conditions that might more frequently fail will reduce the number of such expensive checks.
+- Conditions in triggers and `if` blocks are evaluated from top to bottom, and the evaluation has short-circuiting, meaning that a false condition will skip all subsequent condition checks. This can occasionally be useful if the condition checks are expensive, where putting conditions that might more frequently fail first will reduce the number of such expensive checks.
 
 <img width="900" height="300" alt="image" src="https://github.com/user-attachments/assets/03f2ec41-7612-4257-81e8-da63688c1f8d" />
 
